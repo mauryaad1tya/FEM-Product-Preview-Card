@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+body{
+    background-color: rgb(243, 234, 227);
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    
+
+}
+
+.container{
+    border: solid 1px red;
+    width: 600px;
+    height: 500px;
+    border-radius: 10px;
+    background-color: white;
+    display: flex;
+}
+
+.image{
+    width: 300px;
+    height: 500px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+/* .content-section{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+} */
+
+.heading{
+    margin: 30px;
+    color:hsl(228, 12%, 48%);
+    font-family: 'Montserrat';
+    font-weight:600;
+    letter-spacing: 4px;
+
+}
+
+.pername{
+    margin: 1px 50px 0 30px;
+    font-weight:800;
+    font-size:32px;
+    font-family: 'Fraunces';
+}
+
+.desc{
+    margin: 20px 30px 0 30px;
+    font-family: 'Fraunces';
+    line-height: 25px;
+    color:hsl(228, 12%, 48%);
+}
+
+.amtSection{
+    display: flex;
+
+}
+.amount{
+    font-size: 33px;
+    font-weight: 900;
+    font-family: 'Fraunces';
+    margin: 25px;
+    color: hsl(228, 12%, 48%);
+}
+
+.originalAmt {
+    margin: 31.9px 0 0 5px; 
+    font-weight: 300;
+    font-size: 18px;
+    text-decoration: line-through;
+    color: #999;
+}
+
+.addToCartBtn {
+    border: solid;
+    width: 230px;
+    height: 30px;
+    margin: 10px 0 0 20px;
+    text-align: center;
+    border-radius: 10px;
+    color: white;
+    padding: 10px;
+    background-color: hsl(158, 36%, 37%);
+    display: flex;           
+    align-items: center;     
+    justify-content: center; 
+    gap: 10px;             
+}
+
+.cartimage {
+    width: 16px;            
+    height: 16px;
+}
